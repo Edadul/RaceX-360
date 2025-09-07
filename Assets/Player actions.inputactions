@@ -1,0 +1,114 @@
+{
+    "version": 1,
+    "name": "Player actions",
+    "maps": [
+        {
+            "name": "Driving",
+            "id": "c508d886-254d-45ba-bb75-62303ac2f5b7",
+            "actions": [
+                {
+                    "name": "Steer",
+                    "type": "Value",
+                    "id": "3f9d4cc4-945d-4fed-8983-e4fa2d006239",
+                    "expectedControlType": "Double",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Brake",
+                    "type": "Value",
+                    "id": "b570c513-0248-4e38-bb16-d63254cd81cd",
+                    "expectedControlType": "Double",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Throttle",
+                    "type": "Value",
+                    "id": "b43f8497-756a-4c6c-84eb-e4ab273ec85b",
+                    "expectedControlType": "Double",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c05275b5-6217-4cd3-b344-962a65767306",
+                    "path": "<HID::Thrustmaster Thrustmaster T80 (USB)>/stick/x",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Steer",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d9ef0e70-7035-4cbf-93be-1f6500f7d525",
+                    "path": "<HID::Thrustmaster Thrustmaster T80 (USB)>/stick/down",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Brake",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "c1270d5c-75b0-4946-ace7-136ea8bc9418",
+                    "path": "<HID::Thrustmaster Thrustmaster T80 (USB)>/stick/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Throttle",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "UI",
+            "id": "d0d45a4d-beb9-4c32-9460-fee84282ddf3",
+            "actions": [
+                {
+                    "name": "Click",
+                    "type": "Value",
+                    "id": "08d76261-74c7-4bfc-9a6c-a36ea0094dcc",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4539a7dc-8598-4d3b-b878-95c8199dbcdb",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "558e71c6-c506-4e5d-a846-019729291d5f",
+                    "path": "<Touchscreen>/primaryTouch",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Click",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
